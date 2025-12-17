@@ -1,0 +1,26 @@
+# Airflow
+logs/
+airflow/logs/
+airflow/__pycache__/
+airflow/.pytest_cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment
+.env
+
+# Data (optional, если генерируется)
+data/*.db
+data/*.sqlite
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
